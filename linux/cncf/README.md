@@ -4,7 +4,7 @@
 
 > 数据来源: [CNCF Landscape](https://landscape.cncf.io/)
 >
-> 更新时间: 2026-11-09
+> 更新时间: 2026-11-23
 
 ## 项目统计
 
@@ -12,9 +12,9 @@
 |------|------|
 | [Graduated](#graduated) | 41 |
 | [Incubating](#incubating) | 38 |
-| [Sandbox](#sandbox) | 152 |
+| [Sandbox](#sandbox) | 161 |
 | [Archived](#archived) | 28 |
-| **总计** | **259** |
+| **总计** | **268** |
 
 ---
 
@@ -237,7 +237,7 @@
 
 ---
 
-## Sandbox (152)
+## Sandbox (161)
 
 ### AI Agent (1)
 
@@ -245,7 +245,17 @@
 
 - **[Hive Commons](https://hivecommons.dev)** — Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.
 
-### App Definition and Development (30)
+### AI Native Infra (2)
+
+#### Model Asset and Registry
+
+- **[MatrixHub](https://matrixhub.ai)** — MatrixHub is an open-source, self-hosted, Hugging Face-compatible AI model registry and distribution layer for enterprise inference. It accelerates vLLM and SGLang on Kubernetes with pull-once-serve-all caching, air-gapped delivery, RBAC and multi-tenancy, and cross-region replication.
+
+#### Orchestration and Scheduling
+
+- **[KubeRay](https://github.com/kuberay-project/kuberay)** — A toolkit to run Ray applications on Kubernetes
+
+### App Definition and Development (31)
 
 #### Application Definition & Image Build
 
@@ -267,6 +277,7 @@
 - **[Stacker](https://stackerbuild.io)** — Stacker is a tool for building OCI images and related artifacts such as SBOMs natively via a declarative yaml format.
 - **[Telepresence](https://www.telepresence.io/)** — Telepresence is a local-to-remote kubernetes debugging tool that creates a two-way proxy from your laptop to the cluster. You can access cluster resources as if they were local and intercept traffic to one or more services to develop in an integrated environment without the need for a container build-push-deploy loop.
 - **[Visual Studio Code Kubernetes Tools](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools)** — The extension for developers building applications to run in Kubernetes clusters and for DevOps staff troubleshooting Kubernetes applications.
+- **[VMAPI](https://github.com/vm-api/vm-api)** — Provider-neutral Kubernetes APIs and core controllers for virtual machine lifecycle management
 - **[xRegistry](https://xregistry.io)** — The xRegistry project defines an abstract model for managing metadata about resources and provides a REST-based interface to discover, create, modify and delete those resources.
 
 #### Continuous Integration & Delivery
@@ -289,10 +300,11 @@
 - **[Drasi](https://drasi.io)** — A data change processing platform to simplify change-driven systems that need to detect, evaluate, and react to data changes quickly and efficiently at scale.
 - **[Tremor](https://www.tremor.rs/)** — An early-stage event processing system for unstructured data with rich support for structural pattern-matching, filtering and transformation
 
-### Inference (2)
+### Inference (3)
 
 #### Framework
 
+- **[AI Runway](https://ai-runway.github.io/airunway/)** — AI Runway provides a web UI and a unified Kubernetes CRD to deploy AI models across multiple inference engines and providers.
 - **[KAITO](https://kaito-project.netlify.app/)** — Kubernetes AI Toolchain Operator (KAITO) simplifies LLM inference, tuning, and RAG workloads on Kubernetes.
 - **[llm-d](https://llm-d.ai/)** — llm-d is a Kubernetes-native, high-performance distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension, providing intelligent inference scheduling, prefix-cache-aware routing, prefill/decode disaggregation, hierarchical KV offloading, and traffic- and hardware-aware autoscaling across NVIDIA, AMD, Intel, and Google TPU accelerators.
 
@@ -345,6 +357,7 @@
 - **[Cozystack](https://cozystack.io)** — Cozystack is a free PaaS platform and framework for building private clouds and providing users/customers with managed Kubernetes,  KubeVirt-based VMs, databases as a service, NATS, message brokers, etc. with GPU support in VMs and Kubernetes clusters.
 - **[Eraser](https://eraser-dev.github.io/eraser/)** — Eraser uses vulnerability data to remove non-running images from all Kubernetes nodes in a cluster.
 - **[k0s](https://k0sproject.io/)** — k0s is a CNCF-certified lightweight, Kubernetes distribution with zero dependencies and zero opinion.
+- **[K2s](https://k2s-project.github.io/k2s/)** — K2s is a lightweight Kubernetes distribution for running mixed Windows and Linux workloads, with strong support for offline and air-gapped environments.
 - **[KAI Scheduler](https://kai-scheduler.dev)** — KAI Scheduler is a robust, efficient, and scalable Kubernetes scheduler that optimizes GPU resource allocation for AI workloads in large-scale clusters.
 - **[kcp](https://kcp.io)**
 - **[Koordinator](https://koordinator.sh)** — QoS based scheduling system for hybrid orchestration workloads on Kubernetes, bringing workloads the best layout and status.
@@ -354,7 +367,6 @@
 - **[KubeStellar](https://kubestellar.io)** — KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud
 - **[Kured](https://kured.dev)** — Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS
 - **[OpenFunction](https://openfunction.dev)** — Users can use OpenFunction in several different ways including building functions or applications only, running sync or async serverless functions or applications, building and then running serverless functions or applications, building and then running serverless wasm applications(In progress).  In all use cases, users can utilize Dapr to communicate with various backend services (BaaS).
-- **[OpenShell](https://docs.nvidia.com/openshell/latest/)** — OpenShell provides secure, policy-enforced sandboxed runtimes for autonomous AI agents.
 - **[Serverless Devs](https://www.serverless-devs.com/)** — Serverless Devs developer tool ( Serverless Devs 开发者工具 )
 
 #### Service Mesh
@@ -381,13 +393,14 @@
 
 - **[KubeClipper](https://www.kubeclipper.io/)** — Manage kubernetes in the most light and convenient way.
 
-### Provisioning (39)
+### Provisioning (42)
 
 #### Automation & Configuration
 
 - **[Akri](https://docs.akri.sh)** — A Kubernetes Resource Interface for the Edge
 - **[Atlantis](https://www.runatlantis.io/)** — Terraform Pull Request Automation for Teams
 - **[Cadence Workflow](https://cadenceworkflow.io/)** — Cadence is a distributed, scalable, durable, and highly available fault-oblivious stateful code platform.
+- **[CAIPE](https://caipe.io/)** — CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.
 - **[CDK for Kubernetes (CDK8s)](https://cdk8s.io/)** — CDK8s lets you define Kubernetes apps and components using familiar programming languages and object-oriented APIs.
 - **[kagent](https://kagent.dev/)** — Kagent is an open source programming framework designed for DevOps and platform engineers to run AI agents in Kubernetes
 - **[Kairos](https://kairos.io)** — Transform any Linux system into a secure, customizable, and easily managed platform for edge computing with or without Kubernetes.
@@ -400,6 +413,7 @@
 - **[NMstate](https://nmstate.io/)** — NMstate is a library with an accompanying command line tool that manages host networking settings in a declarative manner. When used in the Kubernetes environment it allows for declarative node network configuration through the Kubernetes API.
 - **[OpenTofu](https://opentofu.org/)** — OpenTofu is an open source infrastructure as code tool that enables users to safely and predictably provision and manage cloud and on-prem infrastructure. It's a community-driven fork of Terraform that maintains backward compatibility while offering enhanced features, stability.
 - **[Runme Notebooks](https://runme.dev/)** — A toolchain that turns Markdown into interactive, cloud-native, runnable Notebook experiences for DevOps.
+- **[SDC](https://docs.sdcio.dev/)** — SDC (Schema Driven Configuration) exposes any schema based configuration as Kubernetes resources.
 - **[Tinkerbell](https://tinkerbell.org/)** — Bare metal provisioning engine, supporting network and ISO booting, BMC interactions, metadata service, and workflow engine.
 
 #### Container Registry
@@ -426,6 +440,7 @@
 - **[Kubewarden](https://www.kubewarden.io)** — Kubewarden is an open source security platform for Kubernetes: a set of complementary components to secure your workloads across the entire lifecycle, from admission to runtime. It includes the Admission Controller (a policy engine powered by WebAssembly policies written in CEL, Rego, Rust, Go, YAML, and others), the Network Enforcer, the Runtime Enforcer, and the SBOM Scanner.
 - **[OAuth2 Proxy](https://oauth2-proxy.github.io/oauth2-proxy/)** — A generic reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers.
 - **[Open Policy Containers](https://openpolicycontainers.com)** — A docker-inspired CLI for building, tagging, pushing, pulling, and signing OPA policies to and from OCI-compliant registries.
+- **[OpenShell](https://docs.nvidia.com/openshell/latest/)** — OpenShell provides secure, policy-enforced sandboxed runtimes for autonomous AI agents.
 - **[OSCAL-COMPASS](https://oscal-compass.dev/)** — The OSCAL COMPASS project is set of tools that enable the creation, validation, and governance of documentation artifacts for compliance needs. It leverages NIST's OSCAL (Open Security Controls Assessment Language) as a standard data format for interchange between tools and people, and provides an opinionated approach to OSCAL SDK and adoption by policy engines.
 - **[Paralus](https://www.paralus.io/)** — Paralus is a free, open source tool that enables controlled, audited access to Kubernetes infrastructure and Zero trust Kubernetes with zero friction.
 - **[Parsec](https://parsec.community/)** — Platform AbstRaction for SECurity service
@@ -434,7 +449,7 @@
 - **[SOPS](https://github.com/getsops)** — sops is an editor of encrypted files that supports YAML, JSON, ENV, INI and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key Vault, age, and PGP.
 - **[Tokenetes](https://tokenetes.io/)** — Tokenetes implements Transaction Tokens (TraTs) for microservices call chains.  It's a Kubernetes-native framework providing immutable identity and context in  service-to-service communication to prevent attacks like software supply chain  or privileged user compromise.
 
-### Runtime (26)
+### Runtime (27)
 
 #### Cloud Native Network
 
@@ -461,6 +476,7 @@
 
 - **[bootc](https://bootc.dev)** — The bootc project provides transactional, in-place operating system images and updates using OCI/Docker container images. This project applies the Docker container layering model to bootable host systems, using standard OCI/Docker containers as a transport and delivery format for base operating system updates.
 - **[composefs](https://github.com/containers/composefs)** — A project that combines Linux kernel features to provide read-only mountable filesystem trees stacking on top of an underlying "lower" Linux filesystem, particularly useful for mounting container images.
+- **[gVisor](https://gvisor.dev/)** — gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.
 - **[Hyperlight](https://github.com/hyperlight-dev/hyperlight)** — A lightweight, secure container runtime solution designed for modern cloud-native workloads
 - **[Inclavare Containers](https://github.com/inclavare-containers/)** — A novel container runtime, aka confidential container, for cloud-native confidential computing and enclave runtime ecosystem
 - **[Interlink](https://interlink-project.dev)** — InterLink aims to provide an abstraction for the execution of a Kubernetes pod on any remote resource capable of managing a Container execution lifecycle thanks to the Virtual Kubelet interface. It allows you to extend your cloud environment anywhere by running Kubernetes workloads on various infrastructures, creating a seamless cloud-native experience across diverse environments.
@@ -477,6 +493,12 @@
 
 - **[KubeElasti](https://kubeelasti.dev)** — Auto scale-to-zero pods when idle and scale up pods when traffic arrives, without losing any requests. KubeElasti uses a smart proxy that queues incoming requests while scaling up targets, ensuring no request loss. It works with existing Kubernetes services and deployments without requiring code changes.
 - **[SlimFaaS](https://github.com/SlimPlanet/SlimFaas)** — The slimest and simplest Function As A Service
+
+### Training (1)
+
+#### Post Training
+
+- **[OpenRL](https://openrl.dev/)** — OpenRL is a self-hosted, Kubernetes-native post-training (SFT and RL) API for LLMs, compatible with the Tinker SDK.
 
 ### Wasm (3)
 

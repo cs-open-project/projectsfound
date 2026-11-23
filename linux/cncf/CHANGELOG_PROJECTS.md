@@ -2,7 +2,26 @@
 
 # CNCF 项目历史
 
-2026-11-09
+2026-11-23
+
+- Project New: CAIPE [sandbox]
+
+- Project New: SDC [sandbox]
+
+- Project New: gVisor [sandbox]
+
+- Project New: K2s [sandbox]
+
+- Project New: VMAPI [sandbox]
+
+- Project New: AI Runway [sandbox]
+
+- Project New: OpenRL [sandbox]
+
+- Project New: KubeRay [sandbox]
+
+- Project New: MatrixHub [sandbox]
+
 
 - Project Graduated: NATS [from incubating]
 
