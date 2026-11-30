@@ -4,7 +4,7 @@
 
 > 数据来源: [CNCF Landscape](https://landscape.cncf.io/)
 >
-> 更新时间: 2026-11-23
+> 更新时间: 2026-11-30
 
 ## 项目统计
 
