@@ -4,7 +4,7 @@
 
 > 数据来源: [CNCF Landscape](https://landscape.cncf.io/)
 >
-> 更新时间: 2026-11-30
+> 更新时间: 2026-12-07
 
 ## 项目统计
 
@@ -12,9 +12,9 @@
 |------|------|
 | [Graduated](#graduated) | 41 |
 | [Incubating](#incubating) | 38 |
-| [Sandbox](#sandbox) | 161 |
+| [Sandbox](#sandbox) | 162 |
 | [Archived](#archived) | 28 |
-| **总计** | **268** |
+| **总计** | **269** |
 
 ---
 
@@ -237,7 +237,7 @@
 
 ---
 
-## Sandbox (161)
+## Sandbox (162)
 
 ### AI Agent (1)
 
@@ -255,10 +255,11 @@
 
 - **[KubeRay](https://github.com/kuberay-project/kuberay)** — A toolkit to run Ray applications on Kubernetes
 
-### App Definition and Development (31)
+### App Definition and Development (32)
 
 #### Application Definition & Image Build
 
+- **[agentregistry](https://aregistry.ai)** — Agentregistry is a cloud-native registry for discovering, curating, and deploying MCP servers, agents, and skills across local development and Kubernetes environments.
 - **[Carvel](https://carvel.dev)** — Carvel provides a set of reliable, single-purpose, composable tools that aid in your application building, configuration, and deployment to Kubernetes.
 - **[Dalec](https://project-dalec.github.io/dalec/)** — Dalec provides a declarative format for building system packages and containers from those packages in a secure way for supply chain security.
 - **[Devfile](https://devfile.io)** — An open standard defining containerized development environments that enables developer tools to simplify and accelerate workflows
@@ -305,7 +306,7 @@
 #### Framework
 
 - **[AI Runway](https://ai-runway.github.io/airunway/)** — AI Runway provides a web UI and a unified Kubernetes CRD to deploy AI models across multiple inference engines and providers.
-- **[KAITO](https://kaito-project.netlify.app/)** — Kubernetes AI Toolchain Operator (KAITO) simplifies LLM inference, tuning, and RAG workloads on Kubernetes.
+- **[KAITO](https://kaito-project.github.io/kaito/docs/)** — Kubernetes AI Toolchain Operator (KAITO) simplifies LLM inference, tuning, and RAG workloads on Kubernetes.
 - **[llm-d](https://llm-d.ai/)** — llm-d is a Kubernetes-native, high-performance distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension, providing intelligent inference scheduling, prefix-cache-aware routing, prefill/decode disaggregation, hierarchical KV offloading, and traffic- and hardware-aware autoscaling across NVIDIA, AMD, Intel, and Google TPU accelerators.
 
 ### Observability and Analysis (12)

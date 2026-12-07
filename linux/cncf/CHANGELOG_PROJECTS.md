@@ -2,7 +2,10 @@
 
 # CNCF 项目历史
 
-2026-11-23
+2026-12-07
+
+- Project New: agentregistry [sandbox]
+
 
 - Project New: CAIPE [sandbox]
 
