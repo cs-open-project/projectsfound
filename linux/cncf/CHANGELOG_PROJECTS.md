@@ -2,7 +2,10 @@
 
 # CNCF 项目历史
 
-2026-12-07
+2026-12-14
+
+- Project New: OpenRiti (formerly OpenChoreo) [sandbox]
+
 
 - Project New: agentregistry [sandbox]
 

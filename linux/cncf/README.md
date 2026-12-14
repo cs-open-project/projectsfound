@@ -4,7 +4,7 @@
 
 > 数据来源: [CNCF Landscape](https://landscape.cncf.io/)
 >
-> 更新时间: 2026-12-07
+> 更新时间: 2026-12-14
 
 ## 项目统计
 
@@ -284,8 +284,8 @@
 #### Continuous Integration & Delivery
 
 - **[Kube-burner](https://kube-burner.github.io/kube-burner/)** — Kubernetes performance and scale test orchestration framework written in golang
-- **[OpenChoreo](https://openchoreo.dev)** — A developer platform for Kubernetes that delivers higher-level abstractions with a Backstage-powered portal, CI/CD, GitOps, and built-in observability.
 - **[OpenGitOps](https://opengitops.dev/)** — OpenGitOps is a set of open-source standards, best practices, and community-focused education to help organizations adopt a structured, standardized approach to implementing GitOps
+- **[OpenRiti (formerly OpenChoreo)](https://openriti.dev)** — OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.
 - **[PipeCD](https://pipecd.dev/)** — GitOps style continuous delivery platform that provides consistent deployment and operations experience for any applications
 - **[werf](https://werf.io/)** — werf is a solution for implementing efficient and consistent software delivery to Kubernetes. It covers the entire CI/CD lifecycle and all related artifacts, glues commonly used tools (Git, Docker/Buildah, Helm, K8s) and facilitates best practices.
 
